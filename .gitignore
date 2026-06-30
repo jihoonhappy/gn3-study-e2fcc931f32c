@@ -1,0 +1,8 @@
+# 원본 기출 PDF (공개 금지)
+기출문제파일/
+# 백업본
+*backup*.html
+# 한글 원본(배포는 index.html 사용)
+시험공부.html
+# 시스템
+.DS_Store
